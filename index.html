@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Akera Hire | Website under construction</title>
-<meta name="description" content="Akera Hire: VMS, TMA and light tower hire across Sydney and surrounds. Our new website is on its way. Call 1300 253 723.">
+<meta name="description" content="Akera Hire: VMS, TMA and light tower hire across Sydney and surrounds. Our new website is on its way. Call 1300 253 723 or email admin@akerahire.com.au.">
 <meta name="theme-color" content="#111015">
 <link rel="icon" href="favicon.ico">
 <link rel="preload" href="fonts/exo-2-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -35,26 +35,28 @@
   h1, h2 { font-family: "Exo 2", ui-sans-serif, system-ui, sans-serif; margin: 0; }
   h1 { font-size: clamp(1.75rem, 6vw, 2.5rem); font-weight: 700; line-height: 1.15; }
   .intro { max-width: 28rem; margin: 0.75rem auto 0; font-size: 1.125rem; color: rgb(255 255 255 / 0.8); text-wrap: balance; }
-  .contact { width: 100%; max-width: 22rem; }
+  .contact { width: 100%; max-width: 36rem; }
+  .ways { display: grid; gap: 0.75rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+  @media (min-width: 40rem) { .ways { grid-template-columns: 1fr 1fr; } }
   h2 { font-size: 1.125rem; font-weight: 600; }
   .way {
     display: flex;
     flex-direction: column;
     justify-content: center;
     min-height: 5rem;
-    margin-top: 1rem;
     padding: 0.75rem 1rem;
     border: 1px solid rgb(255 255 255 / 0.16);
     border-radius: 0.5rem;
     background: #18151e;
     color: #fff;
     text-decoration: none;
+    overflow-wrap: anywhere;
     transition: border-color 150ms;
   }
   .way:hover { border-color: #9c50ff; }
   .way:focus-visible { outline: 2px solid #9c50ff; outline-offset: 2px; }
   .label { font-size: 0.875rem; color: rgb(255 255 255 / 0.7); }
-  .value { font-family: "Exo 2", ui-sans-serif, system-ui, sans-serif; font-size: 1.5rem; font-weight: 600; }
+  .value { font-family: "Exo 2", ui-sans-serif, system-ui, sans-serif; font-size: 1.25rem; font-weight: 600; }
   @media (prefers-reduced-motion: reduce) { .way { transition: none; } }
 </style>
 </head>
@@ -66,7 +68,10 @@
   </main>
   <section class="contact" aria-labelledby="contact-heading">
     <h2 id="contact-heading">Contact us</h2>
-    <a class="way" href="tel:1300253723"><span class="label">Phone</span><span class="value">1300 253 723</span></a>
+    <ul class="ways">
+      <li><a class="way" href="tel:1300253723"><span class="label">Phone</span><span class="value">1300 253 723</span></a></li>
+      <li><a class="way" href="mailto:admin@akerahire.com.au"><span class="label">Email</span><span class="value">admin@akerahire.com.au</span></a></li>
+    </ul>
   </section>
 </body>
 </html>
